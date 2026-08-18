@@ -1,0 +1,11 @@
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\bin\Debug\net9.0\WMS.Infrastructure.deps.json
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\bin\Debug\net9.0\WMS.Infrastructure.dll
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\bin\Debug\net9.0\WMS.Infrastructure.pdb
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\WMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\WMS.Infrastructure.AssemblyInfoInputs.cache
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\WMS.Infrastructure.AssemblyInfo.cs
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\WMS.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\WMS.Infrastructure.dll
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\refint\WMS.Infrastructure.dll
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\WMS.Infrastructure.pdb
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\ref\WMS.Infrastructure.dll

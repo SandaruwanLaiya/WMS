@@ -1,0 +1,11 @@
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\bin\Debug\net9.0\WMS.Domain.deps.json
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\bin\Debug\net9.0\WMS.Domain.dll
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\bin\Debug\net9.0\WMS.Domain.pdb
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\WMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\WMS.Domain.AssemblyInfoInputs.cache
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\WMS.Domain.AssemblyInfo.cs
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\WMS.Domain.csproj.CoreCompileInputs.cache
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\WMS.Domain.dll
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\refint\WMS.Domain.dll
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\WMS.Domain.pdb
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\ref\WMS.Domain.dll
