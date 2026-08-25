@@ -1,11 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "0/lijFHLrEc=",
+  "dgSpecHash": "iZa22wNC46E=",
   "success": true,
   "projectFilePath": "D:\\Personal\\My Projects\\WMS\\WMS\\backend\\WMS.API\\WMS.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\l.sandaruwan\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.12\\microsoft.aspnetcore.openapi.9.0.12.nupkg.sha512",
-    "C:\\Users\\l.sandaruwan\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+    "C:\\Users\\l.sandaruwan\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\l.sandaruwan\\.nuget\\packages\\scalar.aspnetcore\\2.17.1\\scalar.aspnetcore.2.17.1.nupkg.sha512"
   ],
   "logs": []
 }

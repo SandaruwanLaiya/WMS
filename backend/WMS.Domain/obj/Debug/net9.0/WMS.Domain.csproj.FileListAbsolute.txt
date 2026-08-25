@@ -9,3 +9,4 @@ D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\WMS.Domain.d
 D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\refint\WMS.Domain.dll
 D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\WMS.Domain.pdb
 D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\ref\WMS.Domain.dll
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Domain\obj\Debug\net9.0\WMS.Domain.sourcelink.json

@@ -31,3 +31,5 @@ D:\Personal\My Projects\WMS\WMS\backend\WMS.API\obj\Debug\net9.0\refint\WMS.API.
 D:\Personal\My Projects\WMS\WMS\backend\WMS.API\obj\Debug\net9.0\WMS.API.pdb
 D:\Personal\My Projects\WMS\WMS\backend\WMS.API\obj\Debug\net9.0\WMS.API.genruntimeconfig.cache
 D:\Personal\My Projects\WMS\WMS\backend\WMS.API\obj\Debug\net9.0\ref\WMS.API.dll
+D:\Personal\My Projects\WMS\WMS\backend\WMS.API\bin\Debug\net9.0\Scalar.AspNetCore.dll
+D:\Personal\My Projects\WMS\WMS\backend\WMS.API\obj\Debug\net9.0\WMS.API.sourcelink.json

@@ -9,3 +9,4 @@ D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\WMS.
 D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\refint\WMS.Infrastructure.dll
 D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\WMS.Infrastructure.pdb
 D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\ref\WMS.Infrastructure.dll
+D:\Personal\My Projects\WMS\WMS\backend\WMS.Infrastructure\obj\Debug\net9.0\WMS.Infrastructure.sourcelink.json
